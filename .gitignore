@@ -1,6 +1,0 @@
-node_modules/
-uploads/
-*.log
-.DS_Store
-data.json.tmp
-npm-debug.log*
